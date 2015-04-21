@@ -1,7 +1,7 @@
 # Introduction
 
 GBoot makes it easy to create stand-alone, production-grade application that you can "just run".
-GBoot doesn't have any depency out of box, you can used with whatever technology you want (E.g.: guice, spring, jersey 2, etc.)
+GBoot doesn't have any depency out of box, you can used with it whatever technology or library you want (E.g.: guice, spring, jersey 2, etc.)
 GBoot for the moment is focused to use Guice as default DI engine, because for spring already exists spring-boot and the purpos of this project it is to offer an alternative to spring-boot.
 
 # Features

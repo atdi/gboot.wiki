@@ -51,5 +51,5 @@ dependencies {
 Now all you need is to build your gradle file which will generate a fat-jar with all the dependent jars inside.
 To lunch the app is enough to execute the next java command:
 <pre><code>
-java -jar <path to your jar>
+java -jar $path to your jar
 </code></pre>

@@ -9,6 +9,7 @@ GBoot for the moment is focused to use Guice as default DI engine, because for s
 * Create stand-alone applications
 * Embed Tomcat, Jetty or Undertow directly (no need to deploy WAR files)
 * Absolutely no code generation and no requirement for XML configuration
+* GBoot is comming also with some small starters for guice and jersey 2 deployed on jetty, tomcat or undertow
 
 # Quick start
 Gradle file for usage with guice, embedded jetty and jersey 2:

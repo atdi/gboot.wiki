@@ -53,3 +53,11 @@ To lunch the app is enough to execute the next java command:
 <pre><code>
 java -jar $path to your jar
 </code></pre>
+
+If you want to start your app using gradle just execute gBootRun task:
+<pre><code>
+gradle gBootRun
+</code></pre>
+
+As you can see you don't have any additional dependency, and you can even use your class loader if you wish.
+For a full working exmaples with please have a look to examples: https://github.com/atdi/gboot/tree/master/examples 
